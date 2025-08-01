@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Word Enterprises LLC</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #0a3c44; /* Dark Teal */
+      --secondary-color: #b15b21; /* Copper-Orange */
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      background-color: var(--primary-color);
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+    }
+    .hero {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .about-section {
+      background-color: #f8f9fa;
+      padding: 3rem 2rem;
+    }
+    .service-card {
+      border: 1px solid #e0e0e0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      padding: 2rem;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+    .service-icon {
+      font-size: 2rem;
+      color: var(--secondary-color);
+    }
+    .footer {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 2rem 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">Prime Word</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-4">Empowering Businesses Through Expert Consulting</h1>
+      <p class="lead">Insightful strategies, real results.</p>
+      <a href="#contact" class="btn btn-lg btn-outline-light mt-3">Get a Free Consultation</a>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="jumbotron bg-white p-4 rounded">
+        <h2 class="display-6 text-primary">About Us</h2>
+        <p class="lead">PRIME WORD ENTERPRISES LLC is a results-driven consulting firm dedicated to empowering businesses with data-informed strategies, expert guidance, and innovative solutions. With years of experience across multiple sectors, we’re known for clarity, impact, and integrity in every engagement.</p>
+        <hr>
+        <p>Our mission is to provide actionable consulting services that drive growth, efficiency, and long-term value for our clients.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4 text-primary">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="service-card h-100">
+            <div class="service-icon mb-2">📊</div>
+            <h5>Business Strategy</h5>
+            <p>Align your goals with smart, scalable strategies that deliver sustainable results.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card h-100">
+            <div class="service-icon mb-2">⚙️</div>
+            <h5>Operational Improvement</h5>
+            <p>Streamline processes, reduce inefficiencies, and enhance productivity.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card h-100">
+            <div class="service-icon mb-2">📈</div>
+            <h5>Market Research</h5>
+            <p>Make informed decisions with custom insights and competitive intelligence.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card h-100">
+            <div class="service-icon mb-2">🚀</div>
+            <h5>Startup & SME Advisory</h5>
+            <p>Launch and scale with expert guidance and a clear roadmap to success.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card h-100">
+            <div class="service-icon mb-2">💼</div>
+            <h5>Financial & Risk Consulting</h5>
+            <p>Manage risk and plan for financial health with practical, data-backed solutions.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card h-100">
+            <div class="service-icon mb-2">👥</div>
+            <h5>Human Capital Development</h5>
+            <p>Build strong teams and leaders with our talent management and training programs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4 text-primary">Contact Us</h2>
+      <form>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Name">
+          </div>
+          <div class="col-md-6">
+            <input type="email" class="form-control" placeholder="Email">
+          </div>
+          <div class="col-12">
+            <input type="text" class="form-control" placeholder="Subject">
+          </div>
+          <div class="col-12">
+            <textarea class="form-control" rows="5" placeholder="Message"></textarea>
+          </div>
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-primary px-5">Send Message</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer text-center">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 PRIME WORD ENTERPRISES LLC. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

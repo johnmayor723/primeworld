@@ -1,0 +1,61 @@
+
+    :root {
+      --primary-color: #0a3c44; /* Dark Teal */
+      --secondary-color: #b15b21; /* Copper-Orange */
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    h2. {
+        color: var(--secondary-color);
+    }
+    .btn {
+        background-color: var(--primary-color);
+    }
+    .navbar {
+      background-color: whitesmoke;
+      
+    }
+    .nav-link {
+        color: var(--secondary-color);
+    } 
+
+    .navbar-brand{
+      color: white !important;
+    }
+    .hero {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .hero img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-top: 2rem;
+    }
+    .about-section {
+      background-color: #f8f9fa;
+      padding: 3rem 2rem;
+    }
+    .service-card {
+      border: 1px solid #e0e0e0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      padding: 2rem;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+    .service-icon {
+      font-size: 2rem;
+      color: var(--secondary-color);
+    }
+    .footer {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 2rem 0;
+    }
+  
